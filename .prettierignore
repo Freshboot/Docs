@@ -1,0 +1,9 @@
+build
+node_modules
+package-lock.json
+.docusaurus
+.wrangler
+
+# Made by gen-api-docs and npm run sync-api
+api
+openapi

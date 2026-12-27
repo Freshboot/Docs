@@ -1,0 +1,8 @@
+{
+  // Only for the editor and npm run typecheck. Docusaurus does the build.
+  "extends": "@docusaurus/tsconfig",
+  "compilerOptions": {
+    "baseUrl": "./"
+  },
+  "exclude": [".docusaurus", "build"]
+}

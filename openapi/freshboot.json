@@ -1,0 +1,10 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Freshboot API",
+    "version": "0.1.0",
+    "description": "The HTTP API of a Freshboot server, under /api/v1. The reference here is made from the OpenAPI file of the app. It lists no routes yet. A running server serves its own file at /api/v1/openapi.json.",
+    "license": { "name": "Apache-2.0", "identifier": "Apache-2.0" }
+  },
+  "paths": {}
+}
