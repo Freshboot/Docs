@@ -18,27 +18,28 @@
 
 ## Overview
 
-The code for [freshboot.site](https://freshboot.site/) and [docs.freshboot.site](https://docs.freshboot.site/), the website and docs for [Freshboot](https://github.com/Freshboot/Freshboot). Freshboot opens brand new computers and phones in your browser so you can test your app on them.
+Source for [freshboot.site](https://freshboot.site/) and [docs.freshboot.site](https://docs.freshboot.site/), the website and docs for [Freshboot](https://github.com/Freshboot/Freshboot).
 
 <br />
 
 ## Contents
 
-- `src/pages/` is the home page
-- `docs/` is the docs (install, systems, using it, automating it, running it)
-- `openapi/` has the app's OpenAPI file, the API reference is made from it
-- `scripts/` makes the API and command line pages from the app, and checks the links
+- `src/pages/`: home page
+- `docs/`: the docs
+- `openapi/`: the app's OpenAPI file, used for the API reference
+- `scripts/`: generates the API and command line pages and checks links
 
-How to run it on your computer is in [CONTRIBUTING.md](CONTRIBUTING.md).
+See [CONTRIBUTING.md](CONTRIBUTING.md) to run it locally.
 
 <br />
 
 ## Support
 
-If something in the docs is wrong or missing, or Freshboot itself is broken, open an issue in the [Freshboot repo](https://github.com/Freshboot/Freshboot/issues/new/choose). For security stuff please don't post it publicly, see [SECURITY.md](https://github.com/Freshboot/.github/blob/main/SECURITY.md).
+- [Report a docs mistake or a bug](https://github.com/Freshboot/Freshboot/issues/new/choose)
+- [Security reports](https://github.com/Freshboot/.github/blob/main/SECURITY.md)
 
 <br />
 
 ## License
 
-Apache License 2.0, see [LICENSE](LICENSE).
+Apache License 2.0. See [LICENSE](LICENSE).
