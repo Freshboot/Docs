@@ -35,4 +35,5 @@ Each test and each machine can be marked "Works" or "Problem" with a comment. On
 
 Finished tests are removed after 30 days, and earlier if all results together grow past 50 GB. An admin changes both under Settings, Server. "Keep for good" keeps one test until you delete it.
 
-<!-- picture: a result with the recording, the screenshots and a mark set to Problem -->
+![A result with its recording, screenshots and a mark set to Problem](/img/shots/result-light.webp#light)
+![A result with its recording, screenshots and a mark set to Problem](/img/shots/result-dark.webp#dark)

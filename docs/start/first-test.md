@@ -24,7 +24,8 @@ Freshboot downloads the system, installs it and waits until it is quiet. For Deb
 
 The machine shows up in your browser, installs the app and opens it. The status at the top says "App is open" when a window appeared.
 
-<!-- picture: a Debian machine in the browser with the installed app open, the status "App is open" at the top and the test in the sidebar -->
+![A Debian machine in the browser with the installed app open](/img/shots/first-test-light.webp#light)
+![A Debian machine in the browser with the installed app open](/img/shots/first-test-dark.webp#dark)
 
 Use it like any computer. The row above the screen has keys, clipboard, sound, screen size, screenshot and wipe. See [the wall and the machine view](/use/wall/).
 

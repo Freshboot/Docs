@@ -7,7 +7,8 @@ slug: /intro
 
 Freshboot is a free, self hosted web app for testing your app on brand new computers and phones. You give it your app and pick systems. Clean Windows, Linux and Android machines open in your browser, install the app and open it. You use them like real computers. When you close them, everything on them is gone, and the screenshots, videos and logs stay.
 
-<!-- picture: the wall of one test with Windows 11, Debian 13 and an Android phone side by side, the same app open on all three -->
+![A test with Windows 11, Ubuntu 26.04 and an Android phone side by side, the same app open on all three](/img/shots/wall-light.webp#light)
+![A test with Windows 11, Ubuntu 26.04 and an Android phone side by side, the same app open on all three](/img/shots/wall-dark.webp#dark)
 
 ## What you can do with it
 

@@ -29,7 +29,11 @@ docker run -d --name freshboot-host --restart unless-stopped \
 
 The page changes to "The host is connected" when it arrives. After that the host keeps its own key in its volume, and the code is no longer needed.
 
-<!-- picture: the Add a host page with the finished command, and the Hosts card with two connected hosts and their memory use -->
+![The Add a host page with the finished command](/img/shots/add-host-light.webp#light)
+![The Add a host page with the finished command](/img/shots/add-host-dark.webp#dark)
+
+![The Systems page with two connected hosts and their memory use](/img/shots/hosts-light.webp#light)
+![The Systems page with two connected hosts and their memory use](/img/shots/hosts-dark.webp#dark)
 
 ## Build systems on it
 

@@ -35,4 +35,5 @@ These are for testers. They pick from the systems you chose, get new machines an
 
 Use "End link" in the share dialog, or Settings, Shared links. Everyone who has it open is cut off at once, and machines that it opened close.
 
-<!-- picture: the share dialog for a test with "Watch and control" picked and a password set -->
+![The share dialog with Watch and control picked and a password set](/img/shots/share-light.webp#light)
+![The share dialog with Watch and control picked and a password set](/img/shots/share-dark.webp#dark)

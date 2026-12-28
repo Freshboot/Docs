@@ -62,7 +62,8 @@ Do this right away. Until there is an account, whoever opens the page first beco
 
 Next, Freshboot checks your server and asks which systems to build. You can pick them now or later.
 
-<!-- picture: the welcome page "Set up your first system" with the server checks above the list of systems -->
+![The welcome page with the checks of the server above the list of systems](/img/shots/welcome-light.webp#light)
+![The welcome page with the checks of the server above the list of systems](/img/shots/welcome-dark.webp#dark)
 
 ## Use HTTPS
 

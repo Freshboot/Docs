@@ -10,7 +10,8 @@ Watch every machine of a test at once, and use one in full.
 
 A test shows all its machines side by side, live. Each one says where it is, like "Installing" or "App is open". Click one to use it. "Add system" opens one more machine in the same test, "Open again" starts the whole test fresh and "End test" closes all of them.
 
-<!-- picture: the wall of a test with four machines, one installing, three with the app open -->
+![The wall of a test with four machines, one installing and three with the app open](/img/shots/machines-light.webp#light)
+![The wall of a test with four machines, one installing and three with the app open](/img/shots/machines-dark.webp#dark)
 
 ## One machine
 

@@ -26,4 +26,5 @@ This is information, not a virus check. It does not say that an app is safe.
 
 On Windows, reading the changes right after a large install can take about a minute.
 
-<!-- picture: the Changes tab after installing an app on Windows, with the Services section open -->
+![The Changes tab after installing an app on Windows, with the program and the files it added](/img/shots/changes-light.webp#light)
+![The Changes tab after installing an app on Windows, with the program and the files it added](/img/shots/changes-dark.webp#dark)

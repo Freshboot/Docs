@@ -14,7 +14,7 @@ Drop files on the Apps page or on "New test", or paste a link. You can give the 
 
 A link can be:
 
-- A repository or release on GitHub, GitLab, Gitea or Forgejo, also on your own server. The newest release is taken, with its version and notes.
+- A repository or release on GitHub, GitLab, Gitea or Forgejo, also on your own server. The newest release is taken, with its version and notes. For GitHub, `owner/name` is enough.
 - A file to download.
 - A web address. Each machine opens it in its browser and downloads nothing.
 
@@ -44,7 +44,7 @@ Let Freshboot take every new release of a repository by itself.
 3. For a private repository, add an access token that may read it.
 4. Choose whether each new build opens a test, on which systems and for how long.
 
-The first check takes the newest release and leaves the older ones. A new release is taken once its files have stopped changing. "Only tags like" takes some tags only, like `v*`, and "Pre releases" takes those too.
+The first check takes the newest release and leaves the older ones. If the app already has that release, no test opens until the next one. A new release is taken once its files have stopped changing. "Only tags like" takes some tags only, like `v*`, and "Pre releases" takes those too.
 
 | Server            | Token it needs                                                      |
 | ----------------- | ------------------------------------------------------------------- |
@@ -56,7 +56,8 @@ GitHub limits how often a server may ask without a token. An admin can save a Gi
 
 A test opened by a follow counts against your limits, records the screen and closes after the time you set.
 
-<!-- picture: the Follow releases dialog with a GitHub repo, two systems and a test turned on -->
+![The Follow releases page with a GitHub repo, two systems and a test turned on](/img/shots/follow-light.webp#light)
+![The Follow releases page with a GitHub repo, two systems and a test turned on](/img/shots/follow-dark.webp#dark)
 
 ## Get a message
 

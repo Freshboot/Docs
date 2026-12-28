@@ -7,7 +7,7 @@ const SKIP = [
   /^openapi\//,
   /^package-lock\.json$/,
   /^LICENSE$/,
-  /\.(png|ico|svg)$/,
+  /\.(png|ico|svg|webp|mp4)$/,
 ];
 const DASHES = /[\u2013\u2014]/;
 

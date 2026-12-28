@@ -19,8 +19,8 @@ const INSTALL = `docker run -d --name freshboot \\
 
 const sections = [
   {
-    title: "Open any system in a second",
-    text: "Windows 11, Debian, Ubuntu, Fedora and Android phones and tablets. Each system is built once on your server, then saved while it runs. A new copy starts from that saved state, so you don't wait for a boot.",
+    title: "Open a machine in a second",
+    text: "Windows 11, Debian, Ubuntu, Fedora and Android phones and tablets. Each system is built once on your server, then saved while it runs. A new copy starts from that saved state, so you don't wait for a boot. A phone takes some seconds when none is kept ready.",
     link: { to: "/systems/linux/", label: "Systems" },
   },
   {
@@ -87,14 +87,33 @@ export default function Home(): ReactNode {
 
         <ThemedImage
           className={styles.shot}
-          alt="Placeholder for a picture of Freshboot"
+          alt="A test with Windows 11, Ubuntu 26.04 and an Android phone side by side, the same app open on all three"
           width={1440}
-          height={900}
+          height={500}
           sources={{
-            light: useBaseUrl("/img/home/app-light.svg"),
-            dark: useBaseUrl("/img/home/app-dark.svg"),
+            light: useBaseUrl("/img/shots/wall-light.webp"),
+            dark: useBaseUrl("/img/shots/wall-dark.webp"),
           }}
         />
+
+        <section className={styles.install} aria-labelledby="film">
+          <h2 id="film">From a file to running machines</h2>
+          <p>
+            Recorded on a virtual server with 8 cores, at real speed. There is
+            no sound.
+          </p>
+          <video
+            className={styles.shot}
+            controls
+            muted
+            playsInline
+            preload="none"
+            width={1280}
+            height={720}
+            poster={useBaseUrl("/img/shots/film.webp")}
+            src={useBaseUrl("/img/shots/film.mp4")}
+          />
+        </section>
 
         <section className={styles.install} aria-labelledby="install">
           <h2 id="install">Install</h2>

@@ -590,3 +590,14 @@ mark {
   background: var(--tmx-content) !important;
   border: 1px solid var(--tmx-line);
 }
+
+/* A picture in both looks: ![...](x-light.webp#light) and ![...](x-dark.webp#dark). */
+[data-theme="dark"] img[src$="#light"],
+[data-theme="light"] img[src$="#dark"] {
+  display: none;
+}
+.markdown img[src$="#light"],
+.markdown img[src$="#dark"] {
+  border: 1px solid var(--tmx-line);
+  border-radius: var(--tmx-radius-card);
+}

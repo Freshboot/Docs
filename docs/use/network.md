@@ -35,4 +35,5 @@ The Network tab lists every site a machine contacted and every connection it tri
 
 A system contacts some sites on its own, like update servers. Freshboot notes them when it builds the system and marks them apart. This can miss some, and it can't say which program made a connection. Encrypted DNS and hidden server names can leave only an address.
 
-<!-- picture: the Network tab of a machine with a list of sites, one of them blocked -->
+![The Network tab of a machine with the sites it contacted, one of them blocked](/img/shots/network-light.webp#light)
+![The Network tab of a machine with the sites it contacted, one of them blocked](/img/shots/network-dark.webp#dark)
