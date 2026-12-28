@@ -48,6 +48,7 @@ const sidebars: SidebarsConfig = {
       "run/people",
       "run/sso",
       "run/limits",
+      "run/metrics",
       "run/security",
       "run/backup",
       "run/troubleshooting",

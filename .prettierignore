@@ -7,3 +7,6 @@ package-lock.json
 # Made by gen-api-docs and npm run sync-api
 api
 openapi
+
+# Made by npm run gen-cli
+docs/automate/command-line.md

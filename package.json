@@ -16,7 +16,8 @@
     "typecheck": "tsc",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "check-text": "node scripts/check-text.mjs"
+    "check-text": "node scripts/check-text.mjs",
+    "gen-cli": "node scripts/gen-cli.mjs"
   },
   "browserslist": {
     "production": [

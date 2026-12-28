@@ -39,6 +39,30 @@ npm run sync-api -- http://localhost:8400/api/v1/openapi.json
 
 Commit the file. The build makes the pages in `api/` from it, so don't edit those.
 
+## The command line page
+
+`docs/automate/command-line.md` is made from the help of the `freshboot` tool, so don't edit it. It needs Go and a checkout of the app:
+
+```bash
+npm run gen-cli -- ../Freshboot
+```
+
+CI checks once a week that this page and the API reference still match the app.
+
+## Links from the app
+
+The app's help buttons point at pages here. Before you move or rename a page, run this with a checkout of the app:
+
+```bash
+node scripts/check-app-links.mjs ../Freshboot
+```
+
+CI runs it on every push, here and in the app.
+
+## Pictures
+
+A comment like `<!-- picture: what to show -->` marks a place that still needs a screenshot.
+
 ## Making a change
 
 1. Fork the repo and create a branch.

@@ -27,6 +27,7 @@ This is the source for [freshboot.site](https://freshboot.site/) and [docs.fresh
 - `src/pages/`: the home page
 - `docs/`: install, systems, using it, automating it and running it
 - `openapi/`: the app's OpenAPI file, which the API reference is made from
+- `scripts/`: makes the API and command line pages from the app, and checks links
 
 [CONTRIBUTING.md](CONTRIBUTING.md) has how to run it locally.
 
