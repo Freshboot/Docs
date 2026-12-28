@@ -12,7 +12,7 @@ A machine can use the internet. It can't reach the server Freshboot runs on, oth
 
 An admin can let machines reach a private address they need, under Settings, Network defaults. That is where a rule for your own test server goes.
 
-To open a test without any network, pick "No network" under Options. Installing from a file still works, since the file does not go through the network.
+To open a test without any network, pick "No network" under Options. The file itself does not go through the network, so installing works too, unless the app has to download more packages.
 
 ## A bad or broken line
 

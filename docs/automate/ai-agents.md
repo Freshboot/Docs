@@ -119,15 +119,16 @@ The tool never sends hidden files and never replaces a file on your computer.
 
 ## What the agent can do
 
-| Tool                                                                     | What it does                             |
-| ------------------------------------------------------------------------ | ---------------------------------------- |
-| `list_systems`, `list_apps`                                              | What it can open                         |
-| `open_test`, `test_status`, `close`                                      | Open machines, wait for them, close them |
-| `screenshot`, `read_screen`                                              | See the screen                           |
-| `click`, `drag`, `scroll`, `type_text`, `press_keys`, `wait`             | Use it                                   |
-| `run_command`, `read_logs`, `list_files`, `get_file`, `put_file`         | Look inside and move files               |
-| `open_app`, `install_app`, `what_changed`, `set_network`, `wipe_machine` | Try the app                              |
-| `share_link`, `get_results`                                              | Give you a link or the results           |
+| Tool                                                             | What it does                             |
+| ---------------------------------------------------------------- | ---------------------------------------- |
+| `list_systems`, `list_apps`                                      | What it can open                         |
+| `open_test`, `test_status`, `close`                              | Open machines, wait for them, close them |
+| `screenshot`, `read_screen`                                      | See the screen                           |
+| `click`, `drag`, `scroll`, `type_text`, `press_keys`, `wait`     | Use it                                   |
+| `run_command`, `read_logs`, `list_files`, `get_file`, `put_file` | Look inside and move files               |
+| `open_app`, `install_app`, `wipe_machine`                        | Try the app                              |
+| `what_changed`, `list_sites`, `set_network`                      | See what it changed and contacted        |
+| `share_link`, `get_results`                                      | Give you a link or the results           |
 
 `read_screen` gives the parts of the screen as text on Windows and Android. It does not work on Linux, where the agent uses screenshots.
 
