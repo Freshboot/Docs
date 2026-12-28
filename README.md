@@ -20,8 +20,6 @@
 
 This is the source for [freshboot.site](https://freshboot.site/) and [docs.freshboot.site](https://docs.freshboot.site/), the website and docs for [Freshboot](https://github.com/Freshboot/Freshboot). Freshboot opens brand new computers and phones in your browser so you can test your app on them.
 
-The site is not online yet and most pages are not written.
-
 <br />
 
 ## Contents
