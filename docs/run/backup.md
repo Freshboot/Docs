@@ -45,3 +45,7 @@ docker start freshboot
 ```
 
 Then [build your systems](/start/first-test/) again. Extra hosts keep their own key and connect again when the server is back at the same address.
+
+## After a power cut
+
+The database can be missing the changes of the last half minute before the power went. Freshboot starts again as usual, but open machines are gone.
