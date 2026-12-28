@@ -41,6 +41,16 @@ jobs:
       - name: Check the Worker
         run: npx wrangler deploy --dry-run
 
+      - name: Checkout the app
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: Freshboot/Freshboot
+          path: app
+          persist-credentials: false
+
+      - name: Check the pages the app links to
+        run: node scripts/check-app-links.mjs app
+
   workflow-lint:
     name: Workflow lint
     runs-on: ubuntu-24.04
