@@ -19,7 +19,7 @@ Everyone sees the tests and apps of others, unless they are marked "Only I and a
 ## Add someone
 
 1. Open Settings, then People and invites.
-2. Click "Invite a person", pick the role and how long the link works.
+2. Under "Invite a person", pick the role and how long the link works, then click "Create invite link".
 3. Give the link to the person yourself. Freshboot sends no mail. It works once.
 
 The first account is made in the browser right after the install and is an admin.
