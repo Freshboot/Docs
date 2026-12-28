@@ -18,27 +18,27 @@
 
 ## Overview
 
-This is the source for [freshboot.site](https://freshboot.site/) and [docs.freshboot.site](https://docs.freshboot.site/), the website and docs for [Freshboot](https://github.com/Freshboot/Freshboot). Freshboot opens brand new computers and phones in your browser so you can test your app on them.
+The code for [freshboot.site](https://freshboot.site/) and [docs.freshboot.site](https://docs.freshboot.site/), the website and docs for [Freshboot](https://github.com/Freshboot/Freshboot). Freshboot opens brand new computers and phones in your browser so you can test your app on them.
 
 <br />
 
 ## Contents
 
-- `src/pages/`: the home page
-- `docs/`: install, systems, using it, automating it and running it
-- `openapi/`: the app's OpenAPI file, which the API reference is made from
-- `scripts/`: makes the API and command line pages from the app, and checks links
+- `src/pages/` is the home page
+- `docs/` is the docs (install, systems, using it, automating it, running it)
+- `openapi/` has the app's OpenAPI file, the API reference is made from it
+- `scripts/` makes the API and command line pages from the app, and checks the links
 
-[CONTRIBUTING.md](CONTRIBUTING.md) has how to run it locally.
+How to run it on your computer is in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 <br />
 
 ## Support
 
-Found a mistake or something missing in the docs, or a problem with Freshboot itself? Report it in the [Freshboot repo](https://github.com/Freshboot/Freshboot/issues/new/choose). Security problems go through a private report, see [SECURITY.md](https://github.com/Freshboot/.github/blob/main/SECURITY.md).
+If something in the docs is wrong or missing, or Freshboot itself is broken, open an issue in the [Freshboot repo](https://github.com/Freshboot/Freshboot/issues/new/choose). For security stuff please don't post it publicly, see [SECURITY.md](https://github.com/Freshboot/.github/blob/main/SECURITY.md).
 
 <br />
 
 ## License
 
-Apache License 2.0. See [LICENSE](LICENSE).
+Apache License 2.0, see [LICENSE](LICENSE).
