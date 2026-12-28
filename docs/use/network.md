@@ -27,7 +27,7 @@ While a test runs, open the Network tab and pick one for every machine or for on
 | Bad Wi-Fi | 40 ms, with jitter of 60 ms | 3%   | 5000 and 2000 kbit/s  |
 | Satellite | 600 ms                      | none | 25000 and 3000 kbit/s |
 
-"Own values" sets delay, jitter, packet loss and speed yourself. A change takes effect right away, also on open connections.
+"Custom" sets delay, jitter, packet loss and speed yourself. A change takes effect right away, also on open connections.
 
 ## What it contacted
 
